@@ -1,0 +1,16 @@
+# Secrets and local data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite*
+*.db
+private/
+secrets/
+clients/*/private/
+__pycache__/
+.DS_Store
+
+# Исходная расшифровка стороннего видео: только для локального использования
+sources/video-transcript.txt
